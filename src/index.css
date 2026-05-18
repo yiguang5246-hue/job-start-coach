@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #24312c;
+  background: #f6f8f6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at 10% 0%, rgba(170, 217, 187, 0.32), transparent 26rem),
+    radial-gradient(circle at 92% 12%, rgba(244, 176, 168, 0.2), transparent 24rem),
+    linear-gradient(180deg, #f7faf7 0%, #eef6f4 100%);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.22);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .coach-card {
+    @apply rounded-lg border border-white/80 bg-white/90 shadow-calm backdrop-blur;
+  }
+
+  .coach-button {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:translate-y-0;
+  }
+
+  .coach-button-primary {
+    @apply coach-button bg-emerald-700 text-white shadow-sm hover:bg-emerald-800;
+  }
+
+  .coach-button-secondary {
+    @apply coach-button border border-emerald-100 bg-white text-emerald-900 hover:border-emerald-200 hover:bg-emerald-50;
+  }
+
+  .coach-button-soft {
+    @apply coach-button border border-slate-200 bg-slate-50 text-slate-700 hover:bg-white;
+  }
+
+  .coach-input {
+    @apply w-full rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-sm text-slate-800 shadow-sm placeholder:text-slate-400;
+  }
+
+  .coach-label {
+    @apply text-sm font-semibold text-slate-700;
+  }
+
+  .coach-chip {
+    @apply inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700 transition hover:border-emerald-200 hover:bg-emerald-50;
+  }
+}

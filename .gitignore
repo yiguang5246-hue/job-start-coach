@@ -1,0 +1,10 @@
+node_modules
+dist
+.npm-cache
+.DS_Store
+*.log
+*.tsbuildinfo
+node_modules/.tmp
+.tools
+.github-deploy-repo.json
+.github-deploy-repo-name
